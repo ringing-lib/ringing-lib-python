@@ -21,6 +21,7 @@ build-backend = "setuptools.build_meta"
 dev = [
     "cibuildwheel",  # https://cibuildwheel.pypa.io/en/stable/
     "Cython",  # https://cython.readthedocs.io/en/latest/index.html
+    "hypothesis",  # https://hypothesis.readthedocs.io/en/latest/
     "pytest",  # https://docs.pytest.org/en/stable/
     "Sphinx",  # https://www.sphinx-doc.org/en/master/index.html
     "stubgen-pyx",  # https://github.com/jon-edward/stubgen-pyx

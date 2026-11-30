@@ -6,46 +6,49 @@ Changelog
 v0.5.3
 ------
 
-* Added new functions pending wrapping the `extent` class in a future release:
+*  Added new functions pending wrapping the `extent` class in a future release:
 
    *  :func:`position_in_extent`
    *  :func:`nth_row_of_extent`
    *  :func:`sign_of_nth_row_of_extent`
 
+*  Introduced `hypothesis <https://hypothesis.readthedocs.io/en/latest/>`_ for
+   property-based testing
+
 v0.5.2
 ------
 
-* Migrate documentation into docstrings so it can be read from the code itself
+*  Migrate documentation into docstrings so it can be read from the code itself
    or within the REPL.
 
-* Build ARM wheels for Linux systems
+*  Build ARM wheels for Linux systems
 
 v0.5.1
 ------
 
-* Build wheels for Linux systems (``manylinux`` and ``musllinux``).
+*  Build wheels for Linux systems (``manylinux`` and ``musllinux``).
 
 v0.5.0
 ------
 
-* Updated Python version support:
+*  Updated Python version support:
 
    * ⚠️ **BREAKING CHANGE!** Dropped support for Python 3.8, 3.9, 3.10
    * Added support for Python 3.12, 3.13, 3.14, 3.15
    * Note that Python 3.11 is still supported
 
-* Added new methods to :class:`Row`:
+*  Added new methods to :class:`Row`:
 
    *  :meth:`Row.conjugate()`
    *  :meth:`Row.num_cycles()`
    *  :meth:`Row.cycle_size()`
 
-* ⚠️ **BREAKING CHANGE!** Renamed ``Group.symmetric_group`` and
+*  ⚠️ **BREAKING CHANGE!** Renamed ``Group.symmetric_group`` and
    ``Group.alternating_group`` to match upstream.
    These are now :meth:`Group.symmetric` and :meth:`Group.alternating`
    respectively.
 
-* Added new methods to :class:`Group`:
+*  Added new methods to :class:`Group`:
 
    *  :meth:`Group.trivial`
    *  :meth:`Group.dihedral_c`
