@@ -123,6 +123,15 @@ The Row Class
    .. automethod:: conjugator
    .. automethod:: are_conjugate
 
+Row Functions
+-------------
+
+These functions are useful for analysing rows in the context of an extent.
+
+.. autofunction:: position_in_extent
+.. autofunction:: nth_row_of_extent
+.. autofunction:: sign_of_nth_row_of_extent
+
 The Group Class
 ---------------
 

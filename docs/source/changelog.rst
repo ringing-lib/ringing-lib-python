@@ -3,6 +3,15 @@ Changelog
 
 .. currentmodule:: ringing
 
+v0.5.3
+------
+
+* Added new functions pending wrapping the `extent` class in a future release:
+
+   *  :func:`position_in_extent`
+   *  :func:`nth_row_of_extent`
+   *  :func:`sign_of_nth_row_of_extent`
+
 v0.5.2
 ------
 
